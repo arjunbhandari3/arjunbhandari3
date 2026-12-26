@@ -41,12 +41,11 @@ I design and build secure, scalable products for web, mobile and the cloud, from
 ### GitHub activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" /><img alt="GitHub stats" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" /><img alt="Top languages" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" /><img alt="GitHub stats" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" /><img alt="GitHub streak" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" width="49%" /></picture>
 </p>
-
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" /><img alt="GitHub streak" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" /><img alt="Most used languages" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" width="99%" /></picture>
 </p>
 
 ### Featured projects
@@ -59,10 +58,6 @@ I design and build secure, scalable products for web, mobile and the cloud, from
 | [MusicRecommender](https://github.com/arjunbhandari3/MusicRecommender) | Content-based music recommendation system | Python, Machine Learning |
 | [raterestro](https://github.com/arjunbhandari3/raterestro) | Find nearby restaurants and order food | Flutter, Dart |
 | [flutter_note_sqflite](https://github.com/arjunbhandari3/flutter_note_sqflite) | Note-taking app with local storage | Flutter, GetX, sqflite |
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-light.svg" /><img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-light.svg" /></picture>
-</p>
 
 ---
 
