@@ -1,60 +1,55 @@
-<!--
-### Hi there 👋
-**arjunbhandari3/arjunbhandari3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-### <h1 align="center">Hello!, I'm [Arjun Bhandari][website] ![Profile views](https://gpvc.arturio.dev/arjunbhandari3)</h1>
-### <h3 align="center">Full Stack Developer!</h3>
+<h1 align="center">Hi, I'm <a href="https://bhandariarjun.com.np">Arjun Bhandari</a> 👋</h1>
 
-## 🙋‍♂️ About Me 
+<p align="center">
+  <b>Senior Software Engineer</b> · AWS Certified Solutions Architect · Kathmandu, Nepal
+</p>
 
-- 🔭 I work as a Senior Software Engineer at Leapfrog Technology Inc.
-- 👯 I’m looking to collaborate with other developers.
-- 🥅 2026 Goals: Contribute more to Open Source projects.
-
-### Connect with me:
-
-[<img align="left" alt="Arjun" width="30px" src="https://www.nicepng.com/png/full/170-1709508_web-solutions-web-icon-white-png.png" />][website]
-[<img align="left" alt="Arjun | Facebook" width="30px" src="https://logosarchive.com/wp-content/uploads/2021/06/Facebook-Blue-icon.svg" />][facebook]
-[<img align="left" alt="Arjun | LinkedIn" width="30px" src="https://img.icons8.com/fluent/48/000000/linkedin.png" />][linkedin]
-[<img align="left" alt="Arjun | Instagram" width="30px" src="https://img.icons8.com/fluent/48/000000/instagram-new.png" />][instagram]
-
-<br />
+<p align="center">
+  <a href="https://bhandariarjun.com.np"><img alt="Website" src="https://img.shields.io/badge/Website-bhandariarjun.com.np-2563eb?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/arjun-bhandari-712334156"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Arjun_Bhandari-0A66C2?style=flat-square" /></a>
+  <a href="mailto:arjunbhandari3773@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-f5b83d?style=flat-square" /></a>
+  <a href="https://bhandariarjun.com.np/public/Arjun_Bhandari_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-Download_PDF-16a34a?style=flat-square" /></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=arjunbhandari3&color=2563eb&style=flat-square&label=Profile+views" />
+</p>
 
 ---
 
-### Languages and Tools:
-[<img alt="visual studio code" width="35px" src="https://img.icons8.com/fluent/240/000000/visual-studio-code-2019.png" />](https://code.visualstudio.com/)
-[<img alt="javascript" width="35px" src="https://img.icons8.com/color/240/000000/javascript.png" />](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[<img alt="react" width="35px" src="https://img.icons8.com/color/240/000000/react-native.png" />](https://reactjs.org/)
-[<img alt="flutter" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png" />](https://flutter.dev/)
-[<img alt="dart" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/dart/dart.png" />](https://dart.dev/)
-[<img alt="python" width="35px" src="https://img.icons8.com/color/240/000000/python.png">](https://www.python.org/)
-[<img alt="typescript" width="35px" src="https://img.icons8.com/color/240/000000/typescript.png">](https://www.typescriptlang.org/)
-[<img alt="html5" width="35px" src="https://img.icons8.com/color/240/000000/html-5.png">](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[<img alt="css3" width="35px" src="https://img.icons8.com/color/240/000000/css3.png">](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[<img alt="sass" width="35px" src="https://img.icons8.com/color/240/000000/sass.png">](https://sass-lang.com/)
-[<img alt="Node.js" width="35px" src="https://img.icons8.com/color/240/000000/nodejs.png">](https://nodejs.org/en/)
-[<img alt="MySQL" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png">](https://dev.mysql.com/)
-[<img alt="MongoDB" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png">](https://www.mongodb.com/)
-[<img alt="Firebase" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png">](https://firebase.google.com/)
-[<img alt="markdown" width="35px" src="https://img.icons8.com/ios-filled/100/000000/markdown.png">](https://www.markdownguide.org/)
-[<img alt="Git" width="35px" src="https://img.icons8.com/color/240/000000/git.png">](https://git-scm.com/)
-[<img alt="github" width="35px" src="https://img.icons8.com/ios-glyphs/240/000000/github.png">](https://github.com/)
-[<img alt="terminal" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png">](https://docs.microsoft.com/en-us/windows/terminal/)
-<br />
+### About me
 
---- 
-### Pinned Repositories
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=KUMeet&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/KUMeet)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=symptom-checker&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/symptom-checker))
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=vaccine-manager&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/vaccine-manager)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=MusicRecommender&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/MusicRecommender)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=flutter_note_sqflite&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/flutter_note_sqflite)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=arjunbhandari3&repo=raterestro&show_owner=true&theme=highcontrast)](https://github.com/arjunbhandari3/raterestro)
+I design and build secure, scalable products for web, mobile and the cloud, from first sketch to a stable product in production. These days I work mostly on healthcare SaaS, cloud architecture and AI-powered tools.
+
+- 🔭 Senior Software Engineer at **Leapfrog Technology**
+- ☁️ AWS Certified Solutions Architect – Associate
+- 🩺 Building HIPAA-compliant healthcare platforms
+- 🤖 Bringing LLMs and AI into real products and developer workflows
+- 🤝 Open to freelance work and collaboration
+
+### Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square) ![S3](https://img.shields.io/badge/S3-569A31?style=flat-square) ![SQS](https://img.shields.io/badge/SQS-FF4F8B?style=flat-square) ![Cognito](https://img.shields.io/badge/Cognito-DD344C?style=flat-square) ![EventBridge](https://img.shields.io/badge/EventBridge-E7157B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **AI** | ![LLMs](https://img.shields.io/badge/LLMs-6E56CF?style=flat-square) ![OpenAI APIs](https://img.shields.io/badge/OpenAI_APIs-412991?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+
+### Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [symptom-checker](https://github.com/arjunbhandari3/symptom-checker) | AI-assisted symptom analysis with health recommendations and urgency levels | TypeScript, React, Node.js, LangChain, OpenAI |
+| [vaccine-manager](https://github.com/arjunbhandari3/vaccine-manager) | Full-stack app to view, add, update and soft-delete vaccines and their allergies | React, Redux, Node.js, Express, PostgreSQL |
+| [KUMeet](https://github.com/arjunbhandari3/KUMeet) | Video conferencing in the browser | Node.js, Express, WebRTC |
+| [MusicRecommender](https://github.com/arjunbhandari3/MusicRecommender) | Content-based music recommendation system | Python, Machine Learning |
+| [raterestro](https://github.com/arjunbhandari3/raterestro) | Find nearby restaurants and order food | Flutter, Dart |
+| [flutter_note_sqflite](https://github.com/arjunbhandari3/flutter_note_sqflite) | Note-taking app with local storage | Flutter, GetX, sqflite |
 
 ---
 
-[website]: https://bhandariarjun.com.np
-[facebook]: https://www.facebook.com/arjun.bhandari.7505
-[instagram]: https://www.instagram.com/_arjun_bhandari_
-[linkedin]: https://www.linkedin.com/in/arjun-bhandari-712334156
+<p align="center">
+  <a href="https://bhandariarjun.com.np">bhandariarjun.com.np</a> · Thanks for stopping by!
+</p>
