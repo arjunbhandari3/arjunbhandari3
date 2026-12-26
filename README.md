@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/arjun-bhandari-712334156"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Arjun_Bhandari-0A66C2?style=flat-square" /></a>
   <a href="mailto:arjunbhandari3773@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-f5b83d?style=flat-square" /></a>
   <a href="https://bhandariarjun.com.np/public/Arjun_Bhandari_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-Download_PDF-16a34a?style=flat-square" /></a>
+  <a href="https://www.credly.com/badges/eb0b9371-d45f-4a2c-b247-3c22b19c9c08"><img alt="AWS Certified Solutions Architect – Associate" src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=flat-square" /></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=arjunbhandari3&color=2563eb&style=flat-square&label=Profile+views" />
 </p>
 
@@ -19,7 +20,7 @@
 I design and build secure, scalable products for web, mobile and the cloud, from first sketch to a stable product in production. These days I work mostly on healthcare SaaS, cloud architecture and AI-powered tools.
 
 - 🔭 Senior Software Engineer at **Leapfrog Technology**
-- ☁️ AWS Certified Solutions Architect – Associate
+- ☁️ [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/eb0b9371-d45f-4a2c-b247-3c22b19c9c08)
 - 🩺 Building HIPAA-compliant healthcare platforms
 - 🤖 Bringing LLMs and AI into real products and developer workflows
 - 🤝 Open to freelance work and collaboration
@@ -37,6 +38,17 @@ I design and build secure, scalable products for web, mobile and the cloud, from
 | **AI** | ![LLMs](https://img.shields.io/badge/LLMs-6E56CF?style=flat-square) ![OpenAI APIs](https://img.shields.io/badge/OpenAI_APIs-412991?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 
+### GitHub activity
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" /><img alt="GitHub stats" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/stats-light.svg" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" /><img alt="Top languages" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/top-langs-light.svg" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" /><img alt="GitHub streak" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/streak-light.svg" /></picture>
+</p>
+
 ### Featured projects
 
 | Project | What it does | Built with |
@@ -47,6 +59,10 @@ I design and build secure, scalable products for web, mobile and the cloud, from
 | [MusicRecommender](https://github.com/arjunbhandari3/MusicRecommender) | Content-based music recommendation system | Python, Machine Learning |
 | [raterestro](https://github.com/arjunbhandari3/raterestro) | Find nearby restaurants and order food | Flutter, Dart |
 | [flutter_note_sqflite](https://github.com/arjunbhandari3/flutter_note_sqflite) | Note-taking app with local storage | Flutter, GetX, sqflite |
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-light.svg" /><img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/arjunbhandari3/arjunbhandari3/output/snake-light.svg" /></picture>
+</p>
 
 ---
 

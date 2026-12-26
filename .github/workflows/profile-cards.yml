@@ -1,0 +1,89 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&hide=contribs&hide_border=true&bg_color=0d1117&title_color=4f8bff&icon_color=f5b83d&text_color=c9d1d9
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&hide=contribs&hide_border=true&bg_color=ffffff&title_color=2563eb&icon_color=d99a1e&text_color=24292f
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html,css,scss,handlebars,ejs,shell,jupyter%20notebook,swift,objective-c,java,kotlin,c%2B%2B,cmake,procfile&hide_border=true&bg_color=0d1117&title_color=4f8bff&text_color=c9d1d9
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html,css,scss,handlebars,ejs,shell,jupyter%20notebook,swift,objective-c,java,kotlin,c%2B%2B,cmake,procfile&hide_border=true&bg_color=ffffff&title_color=2563eb&text_color=24292f
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&disable_animations=true&background=0D1117&stroke=30363D&ring=4F8BFF&fire=F5B83D&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=4F8BFF&sideLabels=C9D1D9&dates=8B949E
+          path: dist/streak-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&disable_animations=true&background=FFFFFF&stroke=D0D7DE&ring=2563EB&fire=D99A1E&currStreakNum=24292F&sideNums=24292F&currStreakLabel=2563EB&sideLabels=24292F&dates=57606A
+          path: dist/streak-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#2563eb
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f5b83d
+
+      - name: Publish cards to the output branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update profile cards"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
